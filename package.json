@@ -1,0 +1,20 @@
+{
+  "name": "doimus-cudy",
+  "version": "0.1.0",
+  "description": "Cudy routers over the local LuCI web interface — no cloud, no account",
+  "license": "MIT",
+  "main": "index.js",
+  "doimus": {
+    "type": "native",
+    "test_action": "testConfig"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doimushome/doimus-cudy.git"
+  },
+  "bugs": "https://github.com/doimushome/doimus-cudy/issues",
+  "homepage": "https://github.com/doimushome/doimus-cudy#readme"
+}

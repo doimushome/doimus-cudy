@@ -1,0 +1,14 @@
+doimus-cudy
+Copyright (c) 2026 Matteo Crippa
+
+This product includes software originally developed by third parties.
+
+------------------------------------------------------------------------------
+
+ha-cudy-router
+https://github.com/usersaynoso/ha-cudy-router
+Licence: GPL-3.0
+Source:  cudy.js
+
+Modified for Doimus:
+No code from this project is included, so its licence is not shipped. The LuCI endpoint paths and login algorithm are protocol facts, observed on the router's own login page and documented in that project; this implementation was written independently for Doimus.

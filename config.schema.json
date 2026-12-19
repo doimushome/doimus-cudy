@@ -1,0 +1,39 @@
+{
+  "schema": {
+    "type": "object",
+    "properties": {
+      "host": {
+        "type": "string",
+        "title": "Router address",
+        "placeholder": "192.168.1.253",
+        "default": "192.168.1.253",
+        "description": "The router's address on your LAN. Use its IP, not the vendor cloud."
+      },
+      "username": {
+        "type": "string",
+        "title": "Router username",
+        "description": "The administrator username you use in the router's web interface."
+      },
+      "password": {
+        "type": "string",
+        "title": "Router password",
+        "format": "password",
+        "description": "The administrator password from the router's web interface. Stored encrypted on your hub; sent only to the router."
+      },
+      "name": {
+        "type": "string",
+        "title": "Device name",
+        "default": "Cudy router"
+      },
+      "pollInterval": {
+        "type": "integer",
+        "title": "Poll interval (seconds)",
+        "default": 60,
+        "minimum": 10,
+        "maximum": 300,
+        "advanced": true,
+        "description": "How often the hub reads the router's status pages."
+      }
+    }
+  }
+}
