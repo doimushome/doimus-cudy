@@ -35,10 +35,7 @@ function httpFetch(url, init = {}) {
   return new Promise((resolve, reject) => {
     const target = new URL(url);
     const mod = target.protocol === "https:" ? https : http;
-    const headers = {};
-    for (const [key, value] of Object.entries(init.headers || {})) {
-      if (value !== undefined && value !== null) headers[key] = value;
-    }
+    const headers = { ...init.headers };
     const body = init.body;
     if (body !== undefined && body !== null) {
       headers["Content-Length"] = Buffer.byteLength(body);

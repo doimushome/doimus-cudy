@@ -11,13 +11,7 @@ let disposeCommand = null;
 let disposeAction = null;
 let log = null;
 
-function defaultTransport(config) {
-  return new CudyClient({
-    host: config.host,
-    username: config.username,
-    password: config.password,
-  });
-}
+const defaultTransport = (config) => new CudyClient(config);
 
 let transport = defaultTransport;
 
